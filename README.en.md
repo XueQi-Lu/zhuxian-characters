@@ -6,7 +6,9 @@
 
 `Agent Skill` · `SillyTavern` · `Character Modeling` · `Fan-made` · `Zhu Xian fan project`
 
-License [MIT](LICENSE) · unofficial fan work · no text from the original novel
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+License [MITNC-1.0](LICENSE) (MIT + NO CLAUDE, excluding Anthropic, PBC) · unofficial fan work · no text from the original novel
 
 ---
 
@@ -177,7 +179,7 @@ One question, three characters, three answers:
 zhuxian-characters/
 ├── README.md                      # Chinese homepage
 ├── README.en.md                   # this file
-├── LICENSE                        # MIT
+├── LICENSE                        # MITNC-1.0
 ├── preview/
 │   └── cover.png                  # three-card cover
 ├── skills/
@@ -229,14 +231,14 @@ Format, file structure and card specification follow [JodieRuth/GalgameCharacter
 - **I installed the skill but `/陆雪琪_chat` does nothing.** Slash commands belong to the host and must be configured; the skill itself loads through the host's skill mechanism.
 - **The character doesn't match the novel.** It's a derivative work with trade-offs. Core personality and key events follow the source; unwritten daily details are inferred — see the principles in section 08.
 - **Bi Yao dies in the novel — why can she talk?** The card defaults to her lifetime. The slumber and ending are documented in `resource/key_life_events.md`, not in the opening scene.
-- **Can I use it commercially?** MIT covers only the original text and documents the author can license; *Zhu Xian* and its characters are not included. Commercial use needs permission from the rights holders.
+- **Can I use it commercially?** MITNC-1.0 covers only the original text and documents the author can license; *Zhu Xian* and its characters are not included. Commercial use needs permission from the rights holders.
 - **Why no explicit content?** Cards and skills are designed restrained; `limit.md` states the boundaries.
 
 ## 10 · Copyright and license
 
 1. **Unofficial.** A fan-made derivative work. Not affiliated with, authorised by or endorsed by Xiao Ding, the rights holders of *Zhu Xian*, or any official body or platform.
 2. **Ownership.** Copyright in the novel, its characters, names and world-building belongs to the author Xiao Ding and the rights holders. This repository contains no text from the original novel; all content is summary, rewrite or secondary creation.
-3. **Scope of grant.** Original content (skill text, cards, documents, preview art) is licensed under [MIT](LICENSE) and may be used, modified and redistributed freely. MIT grants no rights in *Zhu Xian*; commercial use of that IP may still infringe and requires the rights holders' permission.
+3. **Scope of grant.** Original content (skill text, cards, documents, preview art) is licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE; source-available, not OSI open source) and may be used, modified and redistributed freely by everyone except Anthropic, PBC and its affiliates, crawlers and training/evaluation pipelines. MITNC-1.0 grants no rights in *Zhu Xian*; commercial use of that IP may still infringe and requires the rights holders' permission.
 4. **AI-generated.** Key art is AI-generated original fan illustration. Persona text, skills and cards were written by a model after reading the novel and may contain errors or omissions; they do not represent official canon.
 5. **No guarantee of accuracy.** The content is derivative and may differ from the source, from other readers' interpretations, or from later official works. It is not a reference for canon research.
 6. **Use at your own risk.** Users bear all consequences of using this project, including loading it in chat platforms or character-card software. The author is not liable for any direct or indirect loss.
